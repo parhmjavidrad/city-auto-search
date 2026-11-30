@@ -1,0 +1,43 @@
+.city-field {
+  position: relative;
+  width: 250px;
+  direction: ltr;
+}
+
+.city-field input,
+.city-hint {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px;
+  border: 1px solid transparent;
+  font:
+    20px/1.4 Arial,
+    sans-serif;
+}
+
+.city-hint {
+  position: absolute;
+  inset: 0;
+  color: #888;
+  pointer-events: none;
+}
+
+.city-field input {
+  position: relative;
+  background: transparent;
+  border-color: #888;
+}
+
+.city-field input:focus {
+  outline: 2px solid;
+  outline-color: inherit;
+  outline-color: #888;
+}
+
+.city-field input:focus:not(:placeholder-shown) {
+  outline-color: green;
+}
+
+.city-field input:focus[aria-invalid="true"] {
+  outline-color: red;
+}
